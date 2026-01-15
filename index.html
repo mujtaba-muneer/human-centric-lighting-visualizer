@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" style="padding: 0px; margin: 0px;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Centric Lighting</title>
+    <style>
+        *{font-family:sans-serif;}
+        .slider-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.controls-container{
+    color: aliceblue;
+    @media (width < 600px) {
+            display: flex; 
+            flex-direction: column; 
+            width: 100%;
+            height: auto;
+        }
+}
+
+.custom-slider {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 6px;
+  background: #333;
+  border-radius: 5px;
+  outline: none;
+}
+
+.custom-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+.custom-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+    </style>
+</head>
+<body style=" background-color: #000000; padding: 0px; margin: 0px; " >
+
+    <div style=" display: flex; align-items: center; justify-content: center; height: 100vh;">
+
+<div style="
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+"> 
+
+<div >
+<h4 style="color: #777777; margin: 0px; margin-bottom: 8px;">INSPIRED BY ERCO</h4>
+<h1 style=" color: aliceblue; margin: 0px;">Human Centric Lighting</h1>
+</div>
+
+<div style="border-radius: 12px; overflow: hidden; border: solid 1px white; width: 100%; position: relative; background-color: black;">
+        
+    <img id="img1" src="./assets/Activity.jpg"
+         style=" display: block; max-width: 100%; height: auto; mix-blend-mode: screen;">
+
+    <img id="img2" src="./assets/Architecture.jpg"
+         style="max-width: 100%; height: auto; position: absolute; top: 0; left: 0; mix-blend-mode: screen;">
+
+    <img id="img3" src="./assets/Atmosphere.jpg"
+         style="max-width: 100%; height: auto; position: absolute; top: 0; left: 0; mix-blend-mode: screen;">
+
+    <img id="img4" src="./assets/Daylight.jpg"
+         style="max-width: 100%; height: auto; position: absolute; top: 0; left: 0; mix-blend-mode: screen;">
+</div>
+
+
+        <div class="controls-container" style=" gap: 10px; display: flex; flex-wrap: wrap; width: 100%; height: auto;">
+            <div style=" flex: 1; margin-bottom: 20px; display: flex; justify-content: space-between; gap: 4px;"> 
+                Activity
+           <input class="custom-slider" style="flex:1;" id="s1" type="range" min="0" max="100" value="100">
+            </div>
+            
+             <div style=" flex: 1;  margin-bottom: 20px;display: flex; justify-content: space-between; gap: 4px;"> 
+                Architecture
+           <input class="custom-slider" style="flex:1;" id="s2" type="range" min="0" max="100" value="100">
+            </div>
+
+             <div style=" flex: 1;  margin-bottom: 20px;display: flex; justify-content: space-between; gap: 4px;"> 
+                Atmosphere
+           <input class="custom-slider" style="flex:1;" id="s3" type="range" min="0" max="100" value="100">
+            </div>
+             <div style=" flex: 1;  margin-bottom: 20px;display: flex; justify-content: space-between; gap: 4px;"> 
+                Daylight
+           <input class="custom-slider" style="flex:1;" id="s4" type="range" min="0" max="100" value="100">
+            </div>
+
+        </div>
+    </div>
+
+    </div>
+   
+    <script src="./script.js"></script>
+</body>
+</html>
